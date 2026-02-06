@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1645","POST - Create a new post","","2026-02-07","passed","2026-02-07","","API Automation - JSONPlaceholder CRUD","",""
+"","483","DELETE - Remove the post","","2026-02-07","passed","2026-02-07","","API Automation - JSONPlaceholder CRUD","",""
+"","985","PUT - Update an existing post","","2026-02-07","passed","2026-02-07","","API Automation - JSONPlaceholder CRUD","",""
+"","429","GET - Retrieve the created post","","2026-02-07","passed","2026-02-07","","API Automation - JSONPlaceholder CRUD","",""
